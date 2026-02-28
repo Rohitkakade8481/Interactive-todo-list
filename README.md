@@ -1,5 +1,5 @@
 # Interactive-todo-list
-Modern To-Do List with HTML, CSS &amp; JS
+Modern To-Do List with HTML, CSS & javascript
 # Interactive To-Do List 📝
 
 A modern, interactive **To-Do List web app** built with **HTML, CSS, and JavaScript**. This project is perfect for beginners to practice DOM manipulation, CSS animations, and using `localStorage` for persistent data.  
